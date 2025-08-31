@@ -1,0 +1,81 @@
+header{
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    background-color: #f0f0f0;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 10px 200px;
+    z-index: 999;
+}
+
+.logo{
+    text-decoration: none;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #3a6cf4;
+    text-decoration: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #3a6cf4;
+
+}
+
+nav a:hover {
+    color: #693af4;
+}
+
+.main {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    padding: 100PX 200px;
+}
+
+@media (max-width:750){
+    body{
+        font-size: 12px;
+    }
+}
+
+@media (max-width:400){
+    body{
+        font-size: 10px;
+    }
+}
+ 
+
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.7em;
+    padding: right 30px; 
+}
+
+.content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    width: 21.25em;
+    padding: 25px;
+    margin: 15px;
+    box-shadow:1px;
+}
+
+section{
+background-color: rgb(172, 193, 252);
+padding: 100px 200px; 
+margin-bottom: 20px;
+
+}
